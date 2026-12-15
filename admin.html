@@ -20,13 +20,13 @@
 <div class="panel"><div class="top"><div><h2>Your projects</h2><div class="small" id="count"></div></div><button class="btn primary" id="export">Export projects.json ↓</button></div><div id="list"></div></div>
 <p class="small">Changes are saved as a draft in this browser. Export the JSON and commit it to GitHub to publish. Never put a GitHub access token in this page.</p></main>
 <script>
+const KEY="pps-studio-catalogue";let data=[];const $=id=>document.getElementById(id);
 const ADMIN_USER="MIKE",ADMIN_PASS="8381";
 const login=$("login"),admin=$("adminContent");
 function showAdmin(){login.classList.add("hidden");admin.style.display="block";}
 if(sessionStorage.getItem("mike-admin-unlocked")==="yes")showAdmin();
 $("loginForm").onsubmit=e=>{e.preventDefault();if($("loginUser").value===ADMIN_USER && $("loginPass").value===ADMIN_PASS){sessionStorage.setItem("mike-admin-unlocked","yes");$("loginError").textContent="";showAdmin();}else{$("loginError").textContent="Incorrect username or password."; $("loginPass").value="";}};
 $("logout").onclick=()=>{sessionStorage.removeItem("mike-admin-unlocked");admin.style.display="none";login.classList.remove("hidden");$("loginForm").reset();};
-const KEY="pps-studio-catalogue";let data=[];const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function addDl(label="",url=""){let d=document.createElement("div");d.className="dl";d.innerHTML='<input class="dlname" placeholder="Button label e.g. Android APK" value="'+esc(label)+'"><input class="dlurl" type="url" placeholder="Google Drive public link" value="'+esc(url)+'"><button type="button" class="btn danger">Remove</button>';d.querySelector("button").onclick=()=>d.remove();$("downloads").append(d)}
 function links(){return [...document.querySelectorAll(".dl")].map(x=>({label:x.querySelector(".dlname").value.trim()||"Download",url:x.querySelector(".dlurl").value.trim()})).filter(x=>x.url)}

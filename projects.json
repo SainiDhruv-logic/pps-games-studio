@@ -1,0 +1,5 @@
+[
+  {"id":"krishna","title":"Krishna","category":"app","platform":"Android","version":"In development","status":"In development","description":"A cinematic streaming app concept with discovery, watchlists and a modern player.","cover":"","icon":"▶","featured":true,"downloads":[],"website":""},
+  {"id":"mailguard","title":"MailGuard","category":"app","platform":"Web","version":"Prototype","status":"Prototype","description":"A phishing investigation and email analysis dashboard for safer inboxes.","cover":"","icon":"✉","featured":true,"downloads":[],"website":""},
+  {"id":"game-project","title":"Game Project","category":"game","platform":"PC","version":"Coming soon","status":"Coming soon","description":"An original game project. Replace this sample with your own game details.","cover":"","icon":"🎮","featured":false,"downloads":[],"website":""}
+]

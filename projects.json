@@ -1,5 +1,18 @@
 [
   {
+    "id": "p-1797436271130",
+    "title": "Useless as Metadata",
+    "category": "experiment",
+    "platform": "Web",
+    "version": "1.1.25",
+    "status": "In development",
+    "icon": "Finisher",
+    "description": "Why click a link once when you can add an extra step? Paste a song title or link into the Useless Pagalworld Downloader, hit the big confident button, and get redirected straight to the exact song download page where you still have to click download yourself. Zero MP3 fetching, zero time saved, 100% pure ceremony.",
+    "cover": "https://c.saavncdn.com/749/Useless-Hindi-2025-20250404134539-500x500.jpg",
+    "website": "https://github.com/SainiDhruv-logic/Pagal-is-Useless",
+    "downloads": []
+  },
+  {
     "id": "p-1797327927843",
     "title": "Echo Music",
     "category": "app",

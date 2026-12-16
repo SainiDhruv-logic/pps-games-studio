@@ -58,5 +58,18 @@
     "featured": false,
     "downloads": [],
     "website": ""
+  },
+  {
+    "id": "p-1797428042537",
+    "title": "Bhakti Swara",
+    "category": "app",
+    "platform": "Web",
+    "version": "1.1.1",
+    "status": "Beta",
+    "icon": "🪈",
+    "description": "Contains My New website clone of Iskon Desire Tree Audio Website",
+    "cover": "https://m.media-amazon.com/images/I/51YrcSFYDRL._AC_UF894,1000_QL80_.jpg",
+    "website": "https://cool-krishna.purabdon9.workers.dev/",
+    "downloads": []
   }
 ]
